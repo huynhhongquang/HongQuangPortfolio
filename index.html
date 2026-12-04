@@ -370,7 +370,7 @@ tailwind.config = {
     </div>
     <p class="text-mute max-w-sm text-sm md:text-base">
       Three real-world analytics projects, from investigating CX operations to redesigning a full
-      onboarding data pipeline and analyzing retail profitability.
+      onboarding data pipeline and analyzing a train booking customer journey.
     </p>
   </div>
 
@@ -437,14 +437,14 @@ tailwind.config = {
       </div>
     </button>
 
-    <!-- Card 3: Supermarket Sales & Profitability Analytics -->
-    <button type="button" onclick="openModal('modal-market')" class="text-left group card-hover reveal block w-full rounded-3xl border border-white/10 bg-surface overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-ember">
+    <!-- Card 3: Vexere Train Booking Journey -->
+    <button type="button" onclick="openModal('modal-vexere')" class="text-left group card-hover reveal block w-full rounded-3xl border border-white/10 bg-surface overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-ember">
       <div class="relative w-full h-56 md:h-64 overflow-hidden rounded-t-3xl bg-[linear-gradient(180deg,#FFB020_0%,#E0941A_18%,#8A5A0D_46%,#2E1E08_78%,#0D0D0D_100%)]">
         <div class="absolute inset-0 bg-[radial-gradient(circle_at_16%_14%,rgba(255,255,255,0.18)_0%,rgba(255,255,255,0.04)_18%,transparent_44%),radial-gradient(circle_at_78%_20%,rgba(255,176,32,0.42)_0%,transparent_40%),linear-gradient(180deg,rgba(255,255,255,0.05)_0%,rgba(13,13,13,0.22)_100%)]"></div>
         <div class="absolute inset-0 flex items-center justify-center">
           <div class="text-center px-6">
-            <p class="tag text-white/80 uppercase mb-3">Retail Analytics Case Study</p>
-            <p class="font-extrabold text-2xl md:text-3xl text-white leading-tight">Supermarket Sales &amp;<br>Profitability Analytics</p>
+            <p class="tag text-white/80 uppercase mb-3">Product &amp; Customer Analytics</p>
+            <p class="font-extrabold text-2xl md:text-3xl text-white leading-tight">Train Booking Journey<br>&amp; Customer Behavior</p>
           </div>
         </div>
         <div class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/10 border border-white/20 flex items-center justify-center group-hover:bg-ember group-hover:border-ember transition-colors glow-pulse">
@@ -452,22 +452,21 @@ tailwind.config = {
         </div>
       </div>
       <div class="p-7 md:p-8">
-        <p class="tag text-ember uppercase mb-3">Data Analyst</p>
-        <h3 class="font-extrabold text-xl md:text-2xl text-white mb-3">Sales &amp; Profitability Analytics</h3>
+        <p class="tag text-ember uppercase mb-3">Data Analyst Case Study</p>
+        <h3 class="font-extrabold text-xl md:text-2xl text-white mb-3">Vexere Booking Funnel &amp; Behavior Analysis</h3>
         <p class="text-mute text-sm md:text-base leading-relaxed">
-          Analyzed 1,000 transactions across 3 Myanmar branches with SQL, Python and Power BI,
-          uncovering an inelastic price–quantity relationship (r = 0.0108) and a member satisfaction
-          paradox — deployed as a live interactive dashboard.
+          Analyzed 398,121 events across 55 days to locate friction in the booking journey: only 7.1%
+          of inferred sessions reached seat selection, and journeys over 24 hours showed a markedly
+          lower observed-success share.
         </p>
         <div class="mt-6 flex flex-wrap gap-2">
-          <span class="tag px-3 py-1.5 rounded-full border border-white/15 text-mute2">SQL</span>
-          <span class="tag px-3 py-1.5 rounded-full border border-white/15 text-mute2">Python (pandas, scipy)</span>
-          <span class="tag px-3 py-1.5 rounded-full border border-white/15 text-mute2">Power BI</span>
-          <span class="tag px-3 py-1.5 rounded-full border border-white/15 text-mute2">Hypothesis Testing</span>
+          <span class="tag px-3 py-1.5 rounded-full border border-white/15 text-mute2">SQL (PostgreSQL)</span>
+          <span class="tag px-3 py-1.5 rounded-full border border-white/15 text-mute2">Python</span>
+          <span class="tag px-3 py-1.5 rounded-full border border-white/15 text-mute2">Funnel Analysis</span>
+          <span class="tag px-3 py-1.5 rounded-full border border-white/15 text-mute2">Logistic Regression</span>
         </div>
       </div>
     </button>
-
   </div>
 </section>
 
@@ -938,87 +937,98 @@ tailwind.config = {
   </div>
 </div>
 
-<!-- Modal: Supermarket Sales & Profitability Analytics -->
-<div id="modal-market" class="fixed inset-0 z-50 hidden">
-  <div class="absolute inset-0 bg-black/70 modal-backdrop" onclick="closeModal('modal-market')"></div>
+<!-- Modal: Vexere Train Booking Journey -->
+<div id="modal-vexere" class="fixed inset-0 z-50 hidden">
+  <div class="absolute inset-0 bg-black/70 modal-backdrop" onclick="closeModal('modal-vexere')"></div>
   <div class="relative max-w-3xl mx-auto mt-8 md:mt-16 mb-8 px-4">
     <div class="modal-panel bg-surface border border-white/10 rounded-[2rem] max-h-[85vh] overflow-y-auto p-7 md:p-12">
       <div class="flex items-start justify-between mb-6">
         <div>
-          <p class="tag text-ember uppercase mb-2">Retail Analytics Case Study</p>
-          <h3 class="font-extrabold text-2xl md:text-3xl text-white">Supermarket Sales &amp; Profitability Analytics</h3>
-          <p class="text-mute text-sm mt-2">Role: Data Analyst — Q1 2019, Yangon · Naypyitaw · Mandalay branches</p>
+          <p class="tag text-ember uppercase mb-2">Data Analyst Case Study</p>
+          <h3 class="font-extrabold text-2xl md:text-3xl text-white">Vexere Train Booking Journey &amp; Customer Behavior Analysis</h3>
+          <p class="text-mute text-sm mt-2">Train product event data — March 1 to April 24, 2026</p>
         </div>
-        <button onclick="closeModal('modal-market')" class="shrink-0 w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-ember hover:border-ember transition-colors">
+        <button onclick="closeModal('modal-vexere')" class="shrink-0 w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-ember hover:border-ember transition-colors">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
 
-      <!-- Tabs -->
       <div class="flex gap-2 mb-8 flex-wrap">
-        <button type="button" class="tab-btn active" data-modal="modal-market" data-tab="detail" onclick="switchTab('modal-market','detail')">Case Study Detail</button>
-        <button type="button" class="tab-btn" data-modal="modal-market" data-tab="slide" onclick="switchTab('modal-market','slide')">Presentation Slide</button>
+        <button type="button" class="tab-btn active" data-modal="modal-vexere" data-tab="detail" onclick="switchTab('modal-vexere','detail')">Case Study Detail</button>
+        <button type="button" class="tab-btn" data-modal="modal-vexere" data-tab="slide" onclick="switchTab('modal-vexere','slide')">Presentation Slide</button>
       </div>
 
-      <!-- Tab: Detail -->
-      <div class="tab-panel active" data-panel="modal-market-detail">
+      <div class="tab-panel active" data-panel="modal-vexere-detail">
         <div class="space-y-9 text-mute2 text-sm md:text-base leading-relaxed">
 
           <div>
             <h4 class="font-bold text-white text-base mb-2">Executive Summary</h4>
-            <p>During Q1 2019 across three major Myanmar branches, the supermarket chain generated
-            <b class="text-white">$322,966.75</b> in total revenue and <b class="text-white">$15,379.37</b>
-            in gross profit across <b class="text-white">1,000 transactions</b>. Operational efficiency stayed
-            baseline-consistent under a fixed company-wide gross margin of 4.7619%, while Food and beverages
-            emerged as the top gross-profit contributor. Statistical testing further showed that unit pricing
-            does not drive purchase volume (r = 0.0108, p = 0.7336), meaning unit-price discounts are ineffective
-            at lifting item quantity per ticket.</p>
+            <p>Analyzed <b class="text-white">398,121 event records</b> across 55 days to understand customer behavior
+            through Vexere's train booking journey, identify potential friction points, and uncover optimization
+            opportunities for Product and Marketing. Only <b class="text-white">7.1%</b> of inferred sessions contained a
+            seat-selection event versus 28.2% with a trip-selection event; the top 10 routes made up
+            <b class="text-white">31.35%</b> of checkout orders; and journeys over 24 hours showed a notably lower
+            observed-success-status share (45.19% vs. 68.94%).</p>
           </div>
 
-          <div class="grid sm:grid-cols-3 gap-4">
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
             <div class="rounded-xl border border-white/10 p-4 text-center">
-              <p class="text-2xl font-extrabold text-white">$322,966.75</p>
-              <p class="text-xs text-mute mt-1">Total Revenue</p>
+              <p class="text-2xl font-extrabold text-white">398,121</p>
+              <p class="text-xs text-mute mt-1">Event Records</p>
             </div>
             <div class="rounded-xl border border-white/10 p-4 text-center">
-              <p class="text-2xl font-extrabold text-white">$15,379.37</p>
-              <p class="text-xs text-mute mt-1">Gross Profit</p>
+              <p class="text-2xl font-extrabold text-white">150,056</p>
+              <p class="text-xs text-mute mt-1">Inferred Sessions</p>
             </div>
             <div class="rounded-xl border border-white/10 p-4 text-center">
-              <p class="text-2xl font-extrabold text-white">1,000</p>
-              <p class="text-xs text-mute mt-1">Transactions</p>
+              <p class="text-2xl font-extrabold text-white">1,748</p>
+              <p class="text-xs text-mute mt-1">Checkout Orders</p>
+            </div>
+            <div class="rounded-xl border border-white/10 p-4 text-center">
+              <p class="text-2xl font-extrabold text-white">293</p>
+              <p class="text-xs text-mute mt-1">Checkout Routes</p>
             </div>
           </div>
 
           <div>
             <h4 class="font-bold text-white text-base mb-2">Data &amp; Methodology</h4>
-            <p class="mb-3">A dataset of 1,000 retail transactions (Jan 1 – Mar 30, 2019) across 17 attributes
-            was analyzed with a three-tiered analytical pipeline:</p>
             <ul class="space-y-2 list-disc list-inside">
-              <li><b class="text-white">SQL (GROUP BY, SUM)</b> — Aggregated gross income by product category to identify which categories drive profitability.</li>
-              <li><b class="text-white">Python (pandas, scipy.stats.pearsonr)</b> — Ran Pearson correlation checks to test whether unit price dictates order quantity and whether satisfaction scales with basket size.</li>
-              <li><b class="text-white">Power BI &amp; Treemap</b> — Visualized gross income distribution across product categories to quantify each line's exact profit share.</li>
+              <li><b class="text-white">SQL (PostgreSQL)</b> — Queried and transformed event-level data; session- and order-level aggregations, route concentration, coupon activity and interaction patterns.</li>
+              <li><b class="text-white">Python (pandas, SciPy, statsmodels, scikit-learn)</b> — EDA, chi-square hypothesis testing, logistic regression and model evaluation.</li>
+              <li><b class="text-white">Session &amp; Funnel Analysis</b> — Reconstructed 150,056 sessions using a 30-minute inactivity-gap assumption.</li>
+              <li><b class="text-white">Statistical Analysis</b> — Tested associations between trip duration, coupon usage and observed successful transaction status.</li>
+              <li><b class="text-white">Predictive Modeling</b> — Logistic regression on trip duration and route categories.</li>
+              <li><b class="text-white">Business Translation</b> — Product Owner and Marketing recommendations with proposed KPIs.</li>
             </ul>
+            <p class="mt-3 text-xs text-mute italic">Measurement limitation: the dataset has no explicit session IDs or complete booking outcome lifecycle. Session metrics are inferred, and observed successful transaction status should not be read as confirmed booking success.</p>
           </div>
 
           <div>
             <h4 class="font-bold text-white text-base mb-2">Key Insights</h4>
             <div class="space-y-3">
               <div class="rounded-xl border border-white/10 p-4">
-                <p class="text-white font-semibold text-sm">Product Profit Dynamics — Volume vs. Ticket Value</p>
-                <p class="text-xs text-mute mt-1">Food and beverages leads overall profit ($2,673.56 across 174 orders), while Home and lifestyle yields the highest profit density per ticket ($16.03/order). Health and beauty trails at the bottom ($2,342.56). Growth strategies for high-margin, low-frequency lines need volume pushes, not price cuts.</p>
+                <p class="text-white font-semibold text-sm">1. Booking Journey Friction — Trip Selection to Seat Selection</p>
+                <p class="text-xs text-mute mt-1">Only 28.2% of inferred sessions contained a Trip Select event, while 7.1% contained a Seat Select event (a 25.24% indicative event-presence ratio). This points to seat availability, pricing visibility and seat-selection usability as areas to investigate — these are session-level event presence figures, not verified sequential conversion rates.</p>
               </div>
               <div class="rounded-xl border border-white/10 p-4">
-                <p class="text-white font-semibold text-sm">Inelastic Demand Behavior (Price vs. Quantity)</p>
-                <p class="text-xs text-mute mt-1">Pearson correlation between unit price and quantity is r = 0.0108 (p = 0.7336) — no statistically significant relationship. Price reductions erode margins without driving sales volume.</p>
+                <p class="text-white font-semibold text-sm">2. Route Concentration — Focus on High-Activity Markets</p>
+                <p class="text-xs text-mute mt-1">The top 10 checkout routes accounted for 31.35% of checkout orders, and the Da Nang ↔ Hue pair alone represented 14.07%. A further 38 routes with 10+ orders made up 60.81% of checkout activity, so campaigns and partnerships can be prioritized around routes with stronger activity.</p>
               </div>
               <div class="rounded-xl border border-white/10 p-4">
-                <p class="text-white font-semibold text-sm">Customer Loyalty Paradox</p>
-                <p class="text-xs text-mute mt-1">Members generate 58.7% of revenue ($189,694.76 across 565 transactions) yet rate their experience lower (6.92/10) than non-member shoppers (7.04/10). Rating vs. sales also shows no correlation (r = -0.0364), signalling a retention risk despite membership driving baseline revenue.</p>
+                <p class="text-white font-semibold text-sm">3. Trip Duration — Longer Journeys Show Lower Observed Success</p>
+                <p class="text-xs text-mute mt-1">Journeys over 24 hours had a 45.19% observed-success-status share vs. 68.94% for shorter journeys (−23.75 pp; χ² = 31.845, p &lt; 0.001). Logistic regression showed each extra travel hour is associated with ~3.11% lower odds of a successful status, holding route category constant. This is association, not causation.</p>
               </div>
               <div class="rounded-xl border border-white/10 p-4">
-                <p class="text-white font-semibold text-sm">Payment Preference Balance &amp; Demand Fluctuation</p>
-                <p class="text-xs text-mute mt-1">Payment channels are nearly evenly split — Ewallet (34.5%), Cash (34.4%), Credit card (31.1%). Daily revenue swung from $934.24 (Feb 13) to $7,474.05 (Mar 9) against a $3,628.84 daily average, requiring staffing and inventory plans that account for high-variance peak days.</p>
+                <p class="text-white font-semibold text-sm">4. Coupon Usage — Positive Association, Unproven Incremental Impact</p>
+                <p class="text-xs text-mute mt-1">Orders with coupon activity had a 71.93% observed-success-status share vs. 65.79% without (+6.14 pp; χ² = 5.007, p = 0.0252). Causal impact can't be concluded — controlled experiments are needed to measure incremental bookings, ROI and contribution margin.</p>
+              </div>
+              <div class="rounded-xl border border-white/10 p-4">
+                <p class="text-white font-semibold text-sm">5. Search Behavior — Departure Time and Price Lead Sorting</p>
+                <p class="text-xs text-mute mt-1">Earliest departure (52.79%) and lowest price (26.87%) together made up 79.66% of sort events. Sorting and filtering should be easily accessible, and future tracking should separate active selections from default settings.</p>
+              </div>
+              <div class="rounded-xl border border-white/10 p-4">
+                <p class="text-white font-semibold text-sm">6. Predictive Modeling — Tracking Quality Limits Operational Readiness</p>
+                <p class="text-xs text-mute mt-1">A logistic regression on trip duration and route categories reached ROC-AUC 0.6006 and balanced accuracy 58.42% at a 0.60 threshold; Average Precision of 0.7363 is only modestly above the ~0.6714 baseline. The model is not suitable for automated booking decisions until outcome labels and behavioral features improve.</p>
               </div>
             </div>
           </div>
@@ -1026,39 +1036,38 @@ tailwind.config = {
           <div>
             <h4 class="font-bold text-white text-base mb-2">Strategic Recommendations</h4>
             <ol class="space-y-2 list-decimal list-inside">
-              <li><b class="text-white">Optimize Product Bundling &amp; Cross-Selling</b> — Pair high-frequency Food and beverages with high-ticket Home and lifestyle items to lift average basket size.</li>
-              <li><b class="text-white">Overhaul the Loyalty &amp; Membership Value Proposition</b> — Replace generic promotions with personalized reward tiers and post-purchase follow-ups, since members currently report lower satisfaction than non-members.</li>
-              <li><b class="text-white">Shift Pricing Strategy from Discounting to Value Additions</b> — Halt unit-level price cuts given price-inelastic demand; focus on value-add cross-sells instead.</li>
-              <li><b class="text-white">Dynamic Staffing &amp; Inventory Allocation</b> — Align staffing and stock replenishment with historical peak-volume surges (e.g., mid-March) to optimize costs during low-demand periods (e.g., mid-February).</li>
+              <li><b class="text-white">Reduce Booking Journey Friction</b> — Investigate trip-to-seat selection, improve seat availability and pricing visibility, and establish reliable funnel tracking.</li>
+              <li><b class="text-white">Prioritize High-Activity Routes</b> — Focus campaigns, partnerships and product work on stronger routes, particularly Da Nang ↔ Hue.</li>
+              <li><b class="text-white">Optimize Long-Distance Booking Experience</b> — Make duration, stops, amenities and transport information clearer; validate with controlled experiments.</li>
+              <li><b class="text-white">Measure Incremental Coupon Effectiveness</b> — Run controlled coupon experiments and evaluate incremental bookings, ROI and contribution margin.</li>
+              <li><b class="text-white">Strengthen Event Tracking &amp; Booking Measurement</b> — Track booking stages, payment success/failure, coupon redemption and cancellations before relying on predictive models.</li>
             </ol>
           </div>
 
           <div>
-            <h4 class="font-bold text-white text-base mb-2">Interactive Dashboard</h4>
-            <p class="mb-3">Findings were deployed as a live, interactive web dashboard where stakeholders can
-            filter sales and margin metrics by City, Branch, Product Line, Payment Method, and Customer Type.</p>
-            <a href="https://6a6f59e083d6241a48f91945--hongquangportfolio.netlify.app/" target="_blank" rel="noopener noreferrer" class="pill-btn text-sm !py-2.5 !px-5">
-              Open Live Dashboard <i data-lucide="external-link" class="w-4 h-4"></i>
+            <h4 class="font-bold text-white text-base mb-2">Analysis Notebook</h4>
+            <p class="mb-3">Full SQL-to-Python workflow, statistical tests and model evaluation are available in the Google Colab notebook.</p>
+            <a href="https://colab.research.google.com/drive/1HFdBmlsPYiCXtz7S1CojSd13-JXIIjsA?usp=sharing" target="_blank" rel="noopener noreferrer" class="pill-btn text-sm !py-2.5 !px-5">
+              Open Google Colab <i data-lucide="external-link" class="w-4 h-4"></i>
             </a>
           </div>
 
         </div>
       </div>
 
-      <!-- Tab: Slide -->
-      <div class="tab-panel" data-panel="modal-market-slide">
+      <div class="tab-panel" data-panel="modal-vexere-slide">
         <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
           <p class="text-mute text-sm">Full presentation deck — use the controls inside the frame to navigate slides.</p>
-          <a href="https://docs.google.com/presentation/d/1NmE9tg1NeZDimGu5zh7ikKuMxBsoQlsxDjzjM2wAnXA/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="pill-btn text-xs !py-2 !px-4">
+          <a href="https://docs.google.com/presentation/d/1lzzSMbSPz0lqfd8kzbb2ihSenCMs0Vo9/edit?usp=sharing" target="_blank" rel="noopener noreferrer" class="pill-btn text-xs !py-2 !px-4">
             Open Google Slides <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
           </a>
         </div>
         <div class="slide-frame-wrap">
           <iframe
-            src="https://docs.google.com/presentation/d/1NmE9tg1NeZDimGu5zh7ikKuMxBsoQlsxDjzjM2wAnXA/embed?start=false&loop=false&delayms=3000"
+            src="https://docs.google.com/presentation/d/1lzzSMbSPz0lqfd8kzbb2ihSenCMs0Vo9/preview"
             allowfullscreen="true"
             loading="lazy"
-            title="Supermarket Sales & Profitability Analytics — Presentation Slide">
+            title="Vexere Train Booking Journey &amp; Customer Behavior Analysis — Presentation Slide">
           </iframe>
         </div>
       </div>
@@ -1081,7 +1090,7 @@ tailwind.config = {
   }
   document.addEventListener('keydown', (e)=>{
     if(e.key === 'Escape'){
-      ['modal-momo','modal-ghn','modal-market'].forEach(closeModal);
+      ['modal-momo','modal-ghn','modal-vexere'].forEach(closeModal);
     }
   });
 
