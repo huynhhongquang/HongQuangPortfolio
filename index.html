@@ -60,7 +60,7 @@ body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;overfl
 <header class="relative z-30 max-w-7xl mx-auto px-6 md:px-10 pt-6 flex items-center justify-between">
   <a href="#home" class="font-semibold text-lg tracking-tight">Quang Huynh<sup class="text-[10px] ml-0.5">®</sup></a>
   <nav class="navpill hidden md:flex items-center p-1.5 text-[13px]">
-    <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#achievements" class="hover:text-[#111114] transition-colors">Achievements</a><a href="#experience">Experience</a>
   </nav>
   <a href="#contact" class="btn-dark text-sm !py-2.5">Get in touch <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
 </header>
@@ -180,7 +180,165 @@ body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;overfl
     </button>
   </div>
 </section>
+<!-- ============ ACHIEVEMENTS ============ -->
+<section id="achievements" class="relative max-w-7xl mx-auto px-6 md:px-10 py-20 md:py-28">
+  <div class="grid md:grid-cols-12 gap-8 items-end mb-12 reveal">
+    <div class="md:col-span-7">
+      <p class="eyebrow text-[11px] uppercase text-[#6f6f76] mb-4">Selected Achievements</p>
+      <h2 class="serif text-4xl md:text-6xl leading-[1.02] text-[#111114]">
+        Turning Ideas into <em>Practical Solutions</em>
+      </h2>
+      <div class="mt-5 flex flex-wrap gap-2">
+        <span class="chip bg-white">Project Leadership</span>
+        <span class="chip bg-white">Business Analysis</span>
+        <span class="chip bg-white">Economic Feasibility</span>
+        <span class="chip bg-white">Innovation</span>
+      </div>
+    </div>
+    <div class="md:col-span-5">
+      <p class="text-[#3d3d44] text-sm md:text-base leading-relaxed">
+        My competition experience has taught me to approach complex problems from both business and execution perspectives: understanding the problem, evaluating potential solutions, coordinating people, and assessing whether an idea can create practical value.
+      </p>
+    </div>
+  </div>
 
+  <!-- 3 Achievement Cards (Clickable -> Case Study Modals) -->
+  <div class="grid md:grid-cols-3 gap-6 items-stretch mb-14">
+    <!-- Card 1: Water Hackathon 2025 -->
+    <button type="button" onclick="openModal('modal-ach-wh25')" class="pcard reveal group">
+      <div class="w-full h-44 relative overflow-hidden shrink-0" style="background:linear-gradient(135deg,#e6f7b8,#f4fbe2)">
+        <span class="absolute top-4 left-4 chip bg-white/90 text-[#111114] font-semibold !text-[11px]">Champion · 1st Place</span>
+        <span class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/85 grid place-items-center group-hover:bg-[#111114] group-hover:text-white transition">
+          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </span>
+        <div class="absolute inset-x-6 bottom-5 text-left">
+          <p class="tag uppercase text-[#6f6f76] mb-1">2025 · Aquavation Vietnam</p>
+          <h3 class="serif text-2xl leading-tight text-[#111114]">Water Hackathon 2025</h3>
+        </div>
+      </div>
+      <div class="p-6 flex-1 flex flex-col justify-between">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-[#c2410c] mb-2">Project Manager &amp; Business Analyst</p>
+          <p class="text-sm text-[#55555d] leading-relaxed">
+            Developed <strong>Sông Xanh Barrier</strong>, a non-invasive air-bubble curtain and IoT river-cleaning solution selected among 9 finalists from 30 submissions.
+          </p>
+        </div>
+        <div class="mt-5 flex flex-wrap gap-2">
+          <span class="chip">Sông Xanh Barrier</span>
+          <span class="chip">ESG &amp; IoT</span>
+          <span class="chip">Media Featured</span>
+        </div>
+      </div>
+    </button>
+
+    <!-- Card 2: Water Hackathon 2024 -->
+    <button type="button" onclick="openModal('modal-ach-wh24')" class="pcard reveal group">
+      <div class="w-full h-44 relative overflow-hidden shrink-0" style="background:linear-gradient(135deg,#dff3ff,#f1fbff)">
+        <span class="absolute top-4 left-4 chip bg-white/90 text-[#111114] font-semibold !text-[11px]">1st Runner-up</span>
+        <span class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/85 grid place-items-center group-hover:bg-[#111114] group-hover:text-white transition">
+          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </span>
+        <div class="absolute inset-x-6 bottom-5 text-left">
+          <p class="tag uppercase text-[#6f6f76] mb-1">2024 · Water Innovation</p>
+          <h3 class="serif text-2xl leading-tight text-[#111114]">Water Hackathon 2024</h3>
+        </div>
+      </div>
+      <div class="p-6 flex-1 flex flex-col justify-between">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-[#c2410c] mb-2">Project Lead &amp; Business Analyst</p>
+          <p class="text-sm text-[#55555d] leading-relaxed">
+            Led team planning, target customer validation, and cost-structure feasibility in a national competition uniting 9 finalist teams across HCMC, Hanoi, and Can Tho.
+          </p>
+        </div>
+        <div class="mt-5 flex flex-wrap gap-2">
+          <span class="chip">Customer Discovery</span>
+          <span class="chip">Economic Viability</span>
+          <span class="chip">National Finalist</span>
+        </div>
+      </div>
+    </button>
+
+    <!-- Card 3: Bach Khoa Innovation 2024 -->
+    <button type="button" onclick="openModal('modal-ach-bki24')" class="pcard reveal group">
+      <div class="w-full h-44 relative overflow-hidden shrink-0" style="background:linear-gradient(135deg,#ffe9dc,#fff6ee)">
+        <span class="absolute top-4 left-4 chip bg-white/90 text-[#111114] font-semibold !text-[11px]">2nd Runner-up</span>
+        <span class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/85 grid place-items-center group-hover:bg-[#111114] group-hover:text-white transition">
+          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </span>
+        <div class="absolute inset-x-6 bottom-5 text-left">
+          <p class="tag uppercase text-[#6f6f76] mb-1">2024 · University Innovation</p>
+          <h3 class="serif text-2xl leading-tight text-[#111114]">Bach Khoa Innovation 2024</h3>
+        </div>
+      </div>
+      <div class="p-6 flex-1 flex flex-col justify-between">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-[#c2410c] mb-2">Project Lead &amp; Business Analyst</p>
+          <p class="text-sm text-[#55555d] leading-relaxed">
+            Evaluated value proposition, customer adoption drivers, and commercial feasibility among 91 competing teams at HCMUT.
+          </p>
+        </div>
+        <div class="mt-5 flex flex-wrap gap-2">
+          <span class="chip">Entrepreneurship</span>
+          <span class="chip">Financial Analysis</span>
+          <span class="chip">91 Teams</span>
+        </div>
+      </div>
+    </button>
+  </div>
+
+  <!-- What These Achievements Demonstrate -->
+  <div class="glass rounded-[2rem] p-7 md:p-10 reveal">
+    <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+      <div>
+        <p class="eyebrow text-[11px] uppercase text-[#6f6f76] mb-2">What These Achievements Demonstrate</p>
+        <h3 class="serif text-2xl md:text-3xl text-[#111114]">My demonstrated <em>capabilities</em></h3>
+      </div>
+      <p class="text-xs text-[#6f6f76]">Click any award card above to explore the full case study, role breakdown, and key takeaways.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="soft-card p-5">
+        <span class="w-9 h-9 rounded-xl bg-[#e6f7b8] grid place-items-center mb-4">
+          <i data-lucide="compass" class="w-4 h-4 text-[#111114]"></i>
+        </span>
+        <h4 class="text-sm font-semibold text-[#111114] mb-1.5">Project Ownership</h4>
+        <p class="text-xs text-[#55555d] leading-relaxed">
+          Breaking down complex objectives, structuring workstreams, assigning responsibilities, and keeping teams focused on delivery.
+        </p>
+      </div>
+
+      <div class="soft-card p-5">
+        <span class="w-9 h-9 rounded-xl bg-[#dff3ff] grid place-items-center mb-4">
+          <i data-lucide="trending-up" class="w-4 h-4 text-[#111114]"></i>
+        </span>
+        <h4 class="text-sm font-semibold text-[#111114] mb-1.5">Business &amp; Economic Thinking</h4>
+        <p class="text-xs text-[#55555d] leading-relaxed">
+          Evaluating costs, economic feasibility, potential value, and the practical viability of proposed solutions.
+        </p>
+      </div>
+
+      <div class="soft-card p-5">
+        <span class="w-9 h-9 rounded-xl bg-[#e4dcff] grid place-items-center mb-4">
+          <i data-lucide="users" class="w-4 h-4 text-[#111114]"></i>
+        </span>
+        <h4 class="text-sm font-semibold text-[#111114] mb-1.5">Customer &amp; Stakeholder Perspective</h4>
+        <p class="text-xs text-[#55555d] leading-relaxed">
+          Considering user needs, coordinating different contributors, and connecting business requirements with project development.
+        </p>
+      </div>
+
+      <div class="soft-card p-5">
+        <span class="w-9 h-9 rounded-xl bg-[#ffd9bf] grid place-items-center mb-4">
+          <i data-lucide="zap" class="w-4 h-4 text-[#111114]"></i>
+        </span>
+        <h4 class="text-sm font-semibold text-[#111114] mb-1.5">Problem-solving &amp; Adaptability</h4>
+        <p class="text-xs text-[#55555d] leading-relaxed">
+          Turning ambiguous challenges into structured approaches and making decisions with limited time and resources.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
 <!-- ============ EXPERIENCE & SKILLS (Unified Editorial Theme + Continuous Aligned Timeline) ============ -->
 <section id="experience" class="relative max-w-7xl mx-auto px-6 md:px-10 py-24 md:py-32">
   <div class="flex flex-wrap items-end justify-between gap-6 mb-16 reveal">
@@ -839,7 +997,7 @@ body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;overfl
   }
   document.addEventListener('keydown', (e)=>{
     if(e.key === 'Escape'){
-      ['modal-momo','modal-ghn','modal-vexere'].forEach(closeModal);
+      ['modal-ghn','modal-vexere','modal-ach-wh25','modal-ach-wh24','modal-ach-bki24'].forEach(closeModal);
     }
   });
 
@@ -867,3 +1025,218 @@ body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;overfl
 
 </body>
 </html>
+<!-- Modal: Water Hackathon 2025 -->
+<div id="modal-ach-wh25" class="fixed inset-0 z-50 hidden">
+  <div class="absolute inset-0 bg-[#111114]/35 modal-backdrop" onclick="closeModal('modal-ach-wh25')"></div>
+  <div class="relative max-w-3xl mx-auto mt-8 md:mt-14 mb-8 px-4">
+    <div class="modal-panel bg-[#FAFAF8] border border-[#111114]/10 shadow-2xl rounded-[2rem] max-h-[86vh] overflow-y-auto p-7 md:p-11">
+      <div class="flex items-start justify-between gap-4 mb-6">
+        <div>
+          <p class="tag text-[#c2410c] uppercase mb-2">Champion · 1st Place · 2025 · Aquavation Vietnam</p>
+          <h3 class="serif text-2xl md:text-4xl leading-tight text-[#111114]">Water Hackathon 2025 – <em>Champion</em></h3>
+          <p class="text-[#6f6f76] text-sm mt-2">Role: Project Manager &amp; Business Analyst · Solution: Sông Xanh Barrier</p>
+        </div>
+        <button onclick="closeModal('modal-ach-wh25')" class="shrink-0 w-10 h-10 rounded-full bg-white border border-[#111114]/10 flex items-center justify-center hover:bg-[#111114] hover:text-white transition-colors">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="space-y-7 text-[#3d3d44] text-sm md:text-base leading-relaxed">
+        <div>
+          <h4 class="serif text-xl text-[#111114] mb-2">Competition – What was the challenge?</h4>
+          <p>Water Hackathon 2025 was an innovation competition focused on developing technology-driven solutions for water resource management and environmental protection. Its 2025 theme, <b class="text-[#111114]">Water for a Green Mega City</b>, challenged participants to address urban water and environmental issues through practical innovation.</p>
+        </div>
+
+        <div>
+          <h4 class="serif text-xl text-[#111114] mb-2">Team Project – What did we build?</h4>
+          <p class="mb-3">Our team, <b class="text-[#111114]">Aquavation Vietnam</b>, developed <b class="text-[#111114]">Sông Xanh Barrier</b>, a non-invasive river-cleaning solution using an air-bubble curtain to guide floating and suspended plastic waste toward a designated collection point. The proposed system combined:</p>
+          <ul class="space-y-2 list-disc list-inside">
+            <li>A bubble-curtain mechanism to direct floating waste.</li>
+            <li>Flow sensors to adapt to changing river conditions and tides.</li>
+            <li>IoT-enabled cameras for waste classification and monitoring.</li>
+            <li>Timestamped and geo-tagged reporting to support environmental tracking and ESG transparency.</li>
+          </ul>
+          <p class="mt-3">The solution was designed to reduce reliance on conventional barriers while maintaining waterway accessibility. These technical features were also described in the competition's media coverage.</p>
+        </div>
+
+        <div>
+          <h4 class="serif text-xl text-[#111114] mb-2">My Role – Project Manager &amp; Business Analyst</h4>
+          <ul class="space-y-2 list-disc list-inside">
+            <li><b class="text-[#111114]">Project management:</b> Led project planning, broke down the overall concept into manageable workstreams, assigned responsibilities, and coordinated team progress toward key milestones.</li>
+            <li><b class="text-[#111114]">Business analysis:</b> Evaluated the project's economic feasibility and operational efficiency, assessing whether the proposed solution could be practical beyond the competition environment.</li>
+            <li><b class="text-[#111114]">Analytical support:</b> Analyzed costs, potential benefits, and implementation considerations to support the team's decisions and strengthen the business case.</li>
+            <li><b class="text-[#111114]">Team alignment:</b> Connected technical development with business considerations, helping the team maintain a shared understanding of project priorities and expected outcomes.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="serif text-xl text-[#111114] mb-2">Results – What did we achieve?</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-3">
+            <div class="bg-white rounded-2xl border border-[#111114]/10 p-4 text-center">
+              <p class="serif text-2xl font-semibold text-[#111114]">1st Place</p>
+              <p class="text-xs text-[#6f6f76] mt-1">Champion Title</p>
+            </div>
+            <div class="bg-white rounded-2xl border border-[#111114]/10 p-4 text-center">
+              <p class="serif text-2xl font-semibold text-[#111114]">Top 9 / 30</p>
+              <p class="text-xs text-[#6f6f76] mt-1">Finalist Selection</p>
+            </div>
+            <div class="bg-white rounded-2xl border border-[#111114]/10 p-4 text-center">
+              <p class="serif text-2xl font-semibold text-[#111114]">ESG &amp; Urban</p>
+              <p class="text-xs text-[#6f6f76] mt-1">River Protection Impact</p>
+            </div>
+          </div>
+          <ul class="space-y-1.5 list-disc list-inside text-sm">
+            <li>Won the Champion title at Water Hackathon 2025.</li>
+            <li>Selected among 9 finalist projects from 30 initial submissions.</li>
+            <li>Received recognition for a solution addressing urban river pollution and sustainable waste collection.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="serif text-xl text-[#111114] mb-2">Key Takeaways – What did I learn?</h4>
+          <p>The experience taught me that a promising technical idea is not enough to make a successful project. It also needs a clear execution plan, realistic economic assumptions, and a team that understands how its individual contributions fit into the overall objective. I learned to balance innovation with feasibility, break complex objectives into actionable tasks, and take ownership of both project progress and business considerations.</p>
+        </div>
+
+        <div class="rounded-2xl border border-[#111114]/10 bg-white p-4 text-xs text-[#6f6f76]">
+          <strong class="text-[#111114]">Media coverage:</strong> Báo Nông nghiệp và Môi trường – <em>'Sông xanh barrier' giành giải Nhất cuộc thi Water Hackathon 2025</em>.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal: Water Hackathon 2024 -->
+<div id="modal-ach-wh24" class="fixed inset-0 z-50 hidden">
+  <div class="absolute inset-0 bg-[#111114]/35 modal-backdrop" onclick="closeModal('modal-ach-wh24')"></div>
+  <div class="relative max-w-3xl mx-auto mt-8 md:mt-14 mb-8 px-4">
+    <div class="modal-panel bg-[#FAFAF8] border border-[#111114]/10 shadow-2xl rounded-[2rem] max-h-[86vh] overflow-y-auto p-7 md:p-11">
+      <div class="flex items-start justify-between gap-4 mb-6">
+        <div>
+          <p class="tag text-[#c2410c] uppercase mb-2">1st Runner-up · 2024 · Water Innovation</p>
+          <h3 class="serif text-2xl md:text-4xl leading-tight text-[#111114]">Water Hackathon 2024 – <em>1st Runner-up</em></h3>
+          <p class="text-[#6f6f76] text-sm mt-2">Role: Project Lead &amp; Business Analyst · National University Innovation</p>
+        </div>
+        <button onclick="closeModal('modal-ach-wh24')" class="shrink-0 w-10 h-10 rounded-full bg-white border border-[#111114]/10 flex items-center justify-center hover:bg-[#111114] hover:text-white transition-colors">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="space-y-7 text-[#3d3d44] text-sm md:text-base leading-relaxed">
+        <div>
+          <h4 class="serif text-xl text-[#111114] mb-2">Competition – What was the challenge?</h4>
+          <p>Water Hackathon 2024 challenged university teams to develop innovative and sustainable solutions to problems facing the water sector, including clean water access, water resource management, and environmental protection. The competition brought together <b class="text-[#111114]">9 finalist teams</b> from universities in Ho Chi Minh City, Hanoi, and Can Tho.</p>
+        </div>
+
+        <div>
+          <h4 class="serif text-xl text-[#111114] mb-2">Team Project – What did we do?</h4>
+          <p>Our team developed a solution addressing a practical challenge within the water and sustainability ecosystem. The project required us to consider not only the proposed solution itself, but also its target users, potential market acceptance, and economic feasibility.</p>
+        </div>
+
+        <div>
+          <h4 class="serif text-xl text-[#111114] mb-2">My Role – Project Lead &amp; Business Analyst</h4>
+          <ul class="space-y-2 list-disc list-inside">
+            <li><b class="text-[#111114]">Project leadership:</b> Led the team through project planning, task breakdown, progress monitoring, and coordination of individual contributions.</li>
+            <li><b class="text-[#111114]">Customer analysis:</b> Examined target customer needs and potential adoption factors to assess whether the proposed solution addressed a meaningful market problem.</li>
+            <li><b class="text-[#111114]">Economic feasibility:</b> Evaluated the project's cost structure and economic potential to support business viability assessment.</li>
+            <li><b class="text-[#111114]">Strategic direction:</b> Connected customer insights and financial considerations with project development decisions.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="serif text-xl text-[#111114] mb-2">Results – What did we achieve?</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-3">
+            <div class="bg-white rounded-2xl border border-[#111114]/10 p-4 text-center">
+              <p class="serif text-2xl font-semibold text-[#111114]">1st Runner-up</p>
+              <p class="text-xs text-[#6f6f76] mt-1">National Final Round</p>
+            </div>
+            <div class="bg-white rounded-2xl border border-[#111114]/10 p-4 text-center">
+              <p class="serif text-2xl font-semibold text-[#111114]">9 Finalists</p>
+              <p class="text-xs text-[#6f6f76] mt-1">HCMC · Hanoi · Can Tho</p>
+            </div>
+          </div>
+          <ul class="space-y-1.5 list-disc list-inside text-sm">
+            <li>Achieved 1st Runner-up at Water Hackathon 2024.</li>
+            <li>Competed in a national-level university innovation environment with projects addressing real-world water and sustainability challenges.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="serif text-xl text-[#111114] mb-2">Key Takeaways – What did I learn?</h4>
+          <p>This competition strengthened my understanding that product development should begin with the problem and the people experiencing it, rather than the solution itself. I learned to evaluate ideas through both customer and financial perspectives, while improving my ability to lead a team, structure work, and make decisions with limited resources.</p>
+        </div>
+
+        <div class="rounded-2xl border border-[#111114]/10 bg-white p-4 text-xs text-[#6f6f76]">
+          <strong class="text-[#111114]">Media coverage &amp; Verification:</strong> Tuổi Trẻ – <em>Tìm kiếm giải pháp phát triển bền vững đối với ngành nước</em> (official award certificate available alongside press coverage).
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal: Bach Khoa Innovation 2024 -->
+<div id="modal-ach-bki24" class="fixed inset-0 z-50 hidden">
+  <div class="absolute inset-0 bg-[#111114]/35 modal-backdrop" onclick="closeModal('modal-ach-bki24')"></div>
+  <div class="relative max-w-3xl mx-auto mt-8 md:mt-14 mb-8 px-4">
+    <div class="modal-panel bg-[#FAFAF8] border border-[#111114]/10 shadow-2xl rounded-[2rem] max-h-[86vh] overflow-y-auto p-7 md:p-11">
+      <div class="flex items-start justify-between gap-4 mb-6">
+        <div>
+          <p class="tag text-[#c2410c] uppercase mb-2">2nd Runner-up · 2024 · University Innovation</p>
+          <h3 class="serif text-2xl md:text-4xl leading-tight text-[#111114]">Bach Khoa Innovation 2024 – <em>2nd Runner-up</em></h3>
+          <p class="text-[#6f6f76] text-sm mt-2">Role: Project Lead &amp; Business Analyst · Ho Chi Minh City University of Technology</p>
+        </div>
+        <button onclick="closeModal('modal-ach-bki24')" class="shrink-0 w-10 h-10 rounded-full bg-white border border-[#111114]/10 flex items-center justify-center hover:bg-[#111114] hover:text-white transition-colors">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="space-y-7 text-[#3d3d44] text-sm md:text-base leading-relaxed">
+        <div>
+          <h4 class="serif text-xl text-[#111114] mb-2">Competition – What was the challenge?</h4>
+          <p>Bach Khoa Innovation 2024 was an innovation and entrepreneurship competition organized at Ho Chi Minh City University of Technology. It attracted <b class="text-[#111114]">91 teams</b> across student, high-school, and startup categories, challenging participants to develop and present innovative projects.</p>
+        </div>
+
+        <div>
+          <h4 class="serif text-xl text-[#111114] mb-2">Team Project – What did we build?</h4>
+          <p>Our team developed a project aimed at addressing a practical market or operational problem through an innovative solution. The project involved evaluating its target customers, potential value proposition, and economic feasibility to determine whether the idea could move beyond the initial concept stage.</p>
+        </div>
+
+        <div>
+          <h4 class="serif text-xl text-[#111114] mb-2">My Role – Project Lead &amp; Business Analyst</h4>
+          <ul class="space-y-2 list-disc list-inside">
+            <li><b class="text-[#111114]">Project management:</b> Led project planning, coordinated team responsibilities, and monitored progress throughout the competition.</li>
+            <li><b class="text-[#111114]">Customer analysis:</b> Evaluated target customer needs and identified factors influencing potential adoption.</li>
+            <li><b class="text-[#111114]">Financial and economic analysis:</b> Assessed project costs, potential commercial value, and economic feasibility.</li>
+            <li><b class="text-[#111114]">Decision support:</b> Used customer and economic insights to guide project direction and strengthen the team's presentation.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="serif text-xl text-[#111114] mb-2">Results – What did we achieve?</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-3">
+            <div class="bg-white rounded-2xl border border-[#111114]/10 p-4 text-center">
+              <p class="serif text-2xl font-semibold text-[#111114]">2nd Runner-up</p>
+              <p class="text-xs text-[#6f6f76] mt-1">Podium Finish</p>
+            </div>
+            <div class="bg-white rounded-2xl border border-[#111114]/10 p-4 text-center">
+              <p class="serif text-2xl font-semibold text-[#111114]">91 Teams</p>
+              <p class="text-xs text-[#6f6f76] mt-1">Student, High-School &amp; Startup</p>
+            </div>
+          </div>
+          <ul class="space-y-1.5 list-disc list-inside text-sm">
+            <li>Achieved 2nd Runner-up at Bach Khoa Innovation 2024.</li>
+            <li>Gained experience presenting and defending a project concept in a competitive innovation environment.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="serif text-xl text-[#111114] mb-2">Key Takeaways – What did I learn?</h4>
+          <p>I learned how to turn an initial idea into a structured project proposition by connecting customer needs, economic considerations, and execution planning. More importantly, I developed a stronger sense of ownership as a project leader: setting direction, aligning team members, and ensuring that analytical work translated into decisions.</p>
+        </div>
+
+        <div class="rounded-2xl border border-[#111114]/10 bg-white p-4 text-xs text-[#6f6f76]">
+          <strong class="text-[#111114]">Official competition coverage:</strong> HCMUT – <em>Vòng Chung kết Bach Khoa Innovation 2024</em> · Ministry of Science and Technology – <em>Bach Khoa Innovation 2024</em>.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
