@@ -60,6 +60,12 @@ body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;overfl
 .ach-veil-peach{background:linear-gradient(180deg,rgba(255,233,220,.62) 0%,rgba(255,246,238,.74) 48%,rgba(250,250,248,.96) 100%)}
 .ach-modal-hero{position:relative;border-radius:1.35rem;overflow:hidden;border:1px solid rgba(17,17,20,.10);background:#fff;box-shadow:0 16px 40px -24px rgba(17,17,20,.28)}
 .ach-modal-hero img{width:100%;max-height:360px;object-fit:cover;object-position:center 25%;display:block}
+
+.timeline-rail-wrap{position:relative}
+.timeline-rail{position:absolute;left:7px;top:35px;bottom:0;width:1.5px;background:rgba(17,17,20,.22);transform-origin:top center;will-change:transform}
+.timeline-dot{position:absolute;left:0;top:28px;width:15px;height:15px;border-radius:9999px;background:#111114;box-shadow:0 0 0 4px #FAFAF8;z-index:10;transition:transform .28s cubic-bezier(.2,.8,.2,1),background-color .28s ease;will-change:transform}
+.timeline-dot-active{background:#c2410c}
+.timeline-item:hover .timeline-dot{transform:scale(1.18)}
 </style>
 </head>
 <body>
@@ -308,6 +314,7 @@ body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;overfl
         <p class="eyebrow text-[11px] uppercase text-[#6f6f76] mb-2">What These Achievements Demonstrate</p>
         <h3 class="serif text-2xl md:text-3xl text-[#111114]">My demonstrated <em>capabilities</em></h3>
       </div>
+      <p class="text-xs text-[#6f6f76]">Click any award card above to explore the full case study, role breakdown, and key takeaways.</p>
     </div>
 
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -366,16 +373,16 @@ body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;overfl
   </div>
 
   <div class="grid md:grid-cols-12 gap-x-12 gap-y-14">
-    <!-- Continuous Aligned Timeline -->
+    <!-- Continuous Aligned Timeline (ends cleanly at President SIM-SRC dot) -->
     <div class="md:col-span-6 reveal">
-      <div class="relative">
-        <!-- Single unbroken vertical rail aligned precisely at left: 7px (center 7.5px) -->
-        <div class="absolute left-[7px] top-8 bottom-8 w-[1.5px] bg-[#111114]/15"></div>
+      <div class="timeline-rail-wrap" id="experience-timeline">
+        <!-- Vertical rail aligned precisely at left: 7px, dynamically trimmed to stop at the final dot -->
+        <div class="timeline-rail" id="timeline-rail"></div>
 
         <div class="space-y-8">
           <!-- Milestone 1: ofi Vietnam -->
-          <div class="relative pl-9">
-            <span class="absolute left-0 top-7 w-[15px] h-[15px] rounded-full bg-[#111114] ring-4 ring-[#FAFAF8] z-10"></span>
+          <div class="timeline-item relative pl-9">
+            <span class="timeline-dot timeline-dot-active"></span>
             <div class="glass rounded-[1.6rem] p-6 md:p-7">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
                 <p class="tag uppercase text-[#6f6f76]">May 2026 — August 2026</p>
@@ -393,8 +400,8 @@ body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;overfl
           </div>
 
           <!-- Milestone 2: Vietcetera Media -->
-          <div class="relative pl-9">
-            <span class="absolute left-0 top-7 w-[15px] h-[15px] rounded-full bg-[#111114]/45 ring-4 ring-[#FAFAF8] z-10"></span>
+          <div class="timeline-item relative pl-9">
+            <span class="timeline-dot"></span>
             <div class="soft-card p-6 md:p-7">
               <p class="tag uppercase text-[#6f6f76] mb-2">July 2025 — Dec 2025</p>
               <h3 class="serif text-2xl font-medium text-[#111114]">Junior HR Executive <span class="text-base font-normal text-[#6f6f76]">(Service Contract)</span></h3>
@@ -409,8 +416,8 @@ body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;overfl
           </div>
 
           <!-- Milestone 3: SIM Student Research Club -->
-          <div class="relative pl-9">
-            <span class="absolute left-0 top-7 w-[15px] h-[15px] rounded-full bg-[#111114]/45 ring-4 ring-[#FAFAF8] z-10"></span>
+          <div class="timeline-item relative pl-9">
+            <span class="timeline-dot" id="timeline-last-dot"></span>
             <div class="soft-card p-6 md:p-7">
               <p class="tag uppercase text-[#6f6f76] mb-2">2024 — Present</p>
               <h3 class="serif text-2xl font-medium text-[#111114]">President</h3>
@@ -430,26 +437,47 @@ body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;overfl
     <div class="md:col-span-6 space-y-10 reveal">
       <div>
         <p class="eyebrow text-[11px] uppercase text-[#6f6f76] mb-4">Core Skills</p>
-        <div class="grid grid-cols-2 gap-3.5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
           <div class="soft-card px-4 py-4 flex items-center gap-3">
             <span class="w-9 h-9 rounded-xl bg-[#e6f7b8] grid place-items-center shrink-0"><i data-lucide="bar-chart-3" class="w-4 h-4 text-[#111114]"></i></span>
             <div>
               <p class="text-sm font-semibold text-[#111114]">Power BI</p>
-              <p class="text-xs text-[#6f6f76] mt-0.5">Data Visualization</p>
-            </div>
-          </div>
-          <div class="soft-card px-4 py-4 flex items-center gap-3">
-            <span class="w-9 h-9 rounded-xl bg-[#e4dcff] grid place-items-center shrink-0"><i data-lucide="database" class="w-4 h-4 text-[#111114]"></i></span>
-            <div>
-              <p class="text-sm font-semibold text-[#111114]">SPSS / AMOS</p>
-              <p class="text-xs text-[#6f6f76] mt-0.5">SQL / Python</p>
+              <p class="text-xs text-[#6f6f76] mt-0.5">DAX, Data Visualization</p>
             </div>
           </div>
           <div class="soft-card px-4 py-4 flex items-center gap-3">
             <span class="w-9 h-9 rounded-xl bg-[#dff3ff] grid place-items-center shrink-0"><i data-lucide="table" class="w-4 h-4 text-[#111114]"></i></span>
             <div>
               <p class="text-sm font-semibold text-[#111114]">Excel</p>
-              <p class="text-xs text-[#6f6f76] mt-0.5">Pivot Table, VLOOKUP</p>
+              <p class="text-xs text-[#6f6f76] mt-0.5">Pivot Table, XLOOKUP, VLOOKUP</p>
+            </div>
+          </div>
+          <div class="soft-card px-4 py-4 flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-[#e4dcff] grid place-items-center shrink-0"><i data-lucide="database" class="w-4 h-4 text-[#111114]"></i></span>
+            <div>
+              <p class="text-sm font-semibold text-[#111114]">SQL</p>
+              <p class="text-xs text-[#6f6f76] mt-0.5">Querying, Joins, Aggregations</p>
+            </div>
+          </div>
+          <div class="soft-card px-4 py-4 flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-[#d9f7e6] grid place-items-center shrink-0"><i data-lucide="code-2" class="w-4 h-4 text-[#111114]"></i></span>
+            <div>
+              <p class="text-sm font-semibold text-[#111114]">Python</p>
+              <p class="text-xs text-[#6f6f76] mt-0.5">Pandas, SciPy, Data Cleaning</p>
+            </div>
+          </div>
+          <div class="soft-card px-4 py-4 flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-[#f3e8ff] grid place-items-center shrink-0"><i data-lucide="sigma" class="w-4 h-4 text-[#111114]"></i></span>
+            <div>
+              <p class="text-sm font-semibold text-[#111114]">SPSS / AMOS</p>
+              <p class="text-xs text-[#6f6f76] mt-0.5">Statistical Analysis, SEM</p>
+            </div>
+          </div>
+          <div class="soft-card px-4 py-4 flex items-center gap-3">
+            <span class="w-9 h-9 rounded-xl bg-[#fff0d9] grid place-items-center shrink-0"><i data-lucide="kanban" class="w-4 h-4 text-[#111114]"></i></span>
+            <div>
+              <p class="text-sm font-semibold text-[#111114]">Project Management</p>
+              <p class="text-xs text-[#6f6f76] mt-0.5">Planning, SOPs, Stakeholder Mgmt</p>
             </div>
           </div>
           <div class="soft-card px-4 py-4 flex items-center gap-3">
@@ -466,7 +494,7 @@ body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;overfl
               <p class="text-xs text-[#6f6f76] mt-0.5">Strong prioritization</p>
             </div>
           </div>
-          <div class="soft-card px-4 py-4 flex items-center gap-3">
+          <div class="soft-card px-4 py-4 flex items-center gap-3 sm:col-span-2">
             <span class="w-9 h-9 rounded-xl bg-[#ffe9dc] grid place-items-center shrink-0"><i data-lucide="globe" class="w-4 h-4 text-[#111114]"></i></span>
             <div>
               <p class="text-sm font-semibold text-[#111114]">English</p>
@@ -1299,6 +1327,45 @@ body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;overfl
     });
   }, { threshold: 0.12 });
   revealEls.forEach(el=>io.observe(el));
+
+  // Timeline rail precision height (stops exactly at the center of President SIM-SRC dot)
+  const timelineWrap = document.getElementById('experience-timeline');
+  const timelineRail = document.getElementById('timeline-rail');
+  const timelineLastDot = document.getElementById('timeline-last-dot');
+
+  function updateTimelineRail(){
+    if(!timelineWrap || !timelineRail || !timelineLastDot) return;
+    const wrapRect = timelineWrap.getBoundingClientRect();
+    const dotRect = timelineLastDot.getBoundingClientRect();
+    const railTop = 35; // center of first dot (top-7 = 28px + half of 15px = 7.5px)
+    const lastDotCenter = (dotRect.top - wrapRect.top) + (dotRect.height / 2);
+    const height = Math.max(0, lastDotCenter - railTop);
+    timelineRail.style.bottom = 'auto';
+    timelineRail.style.height = height + 'px';
+  }
+  updateTimelineRail();
+  window.addEventListener('resize', updateTimelineRail);
+  window.addEventListener('load', updateTimelineRail);
+
+  // Subtle sway animation on the timeline rail & solid dots when scrolling past
+  let swayTimer = null;
+  let lastScrollY = window.scrollY;
+  window.addEventListener('scroll', ()=>{
+    if(!timelineWrap) return;
+    const rect = timelineWrap.getBoundingClientRect();
+    const inView = rect.top < window.innerHeight && rect.bottom > 0;
+    const delta = Math.abs(window.scrollY - lastScrollY);
+    lastScrollY = window.scrollY;
+    if(inView && delta > 3){
+      timelineWrap.classList.remove('timeline-swaying');
+      void timelineWrap.offsetWidth;
+      timelineWrap.classList.add('timeline-swaying');
+      clearTimeout(swayTimer);
+      swayTimer = setTimeout(()=>{
+        timelineWrap.classList.remove('timeline-swaying');
+      }, 600);
+    }
+  }, { passive: true });
 </script>
 
 </body>
